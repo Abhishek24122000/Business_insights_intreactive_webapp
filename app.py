@@ -686,7 +686,7 @@ with col1:
     monthly_revenue = (
         filtered
         .set_index("Order_Date")
-        .resample("M")["Revenue"]
+        .resample("ME")["Revenue"]
         .sum()
         .reset_index()
     )
@@ -726,7 +726,7 @@ with col2:
     monthly_profit = (
         filtered
         .set_index("Order_Date")
-        .resample("M")["Profit"]
+        .resample("ME")["Profit"]
         .sum()
         .reset_index()
     )
